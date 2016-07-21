@@ -3,7 +3,7 @@
 When the generator initially loads it it will request your ColdFusion Administrator password, after which it should automatically populate several select boxes.
 The first is available DSNs (for supported dbms see above). Once the DSN loads, the tables
 select should populate with a list of tables within that DSN. Lastly, the templates select
-should populate with all available xsl template options (learn more about [customizing templates](CustomizingTemplates.md) and about the included [Templates](Templates.md)).
+should populate with all available xsl template options (learn more about [customizing templates](/deanlaw/cfcgenerator/wiki/customizing-templates) and about the included [Templates](/deanlaw/cfcgenerator/wiki/templates)).
 
 To generate templates:
 
