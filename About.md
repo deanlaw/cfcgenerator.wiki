@@ -1,9 +1,5 @@
-# Introduction #
+# About the generator.
 
-About the generator.
-
-
-# Details #
 
 The Illudium PU-36 Code Generator uses database metadata that it converts into a custom
 XML format and applies to XSL templates to generate ColdFusion code for you. While most of
